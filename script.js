@@ -19,7 +19,7 @@ async function searchMovie() {
         const data = await response.json();
 
         if (data.length === 0) {
-            statusText.textContent = "Movie not found";
+            statusText.textContent = "Movie is not found";
             return;
         }
 
